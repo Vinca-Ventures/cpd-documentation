@@ -9,23 +9,47 @@ description: "The design behind the CPD products, written for non-technical read
 
 ## Goals
 
-- What are the products trying to achieve?
+- Give trainers one simple place to keep their CPD hours, notes, reflections and evidence.
+- Supply a fresh, trustworthy library of learning material without anyone having to search for it by hand.
+- Make it easy to produce evidence for appraisals and audits.
+- Keep the price low: one plan at £3.99 per month.
 
 ## Users and their needs
 
 | User | What they need |
 | --- | --- |
-| Add user type | Add need |
+| Trainers (first aid, fire, food hygiene, manual handling, mental health, safety, language and others) | A quick way to log CPD and show proof of it. |
+| Trainers preparing for an appraisal or audit | A tidy portfolio they can download as a PDF. |
+| People who use AI assistants | A way to search the library from Claude, ChatGPT or Grok. |
+| Our team | A library that fills and cleans itself with little manual work. |
 
 ## How the pieces connect
 
-Describe, in plain words, how CPD Ingest, CPD Suite and the CPD Suite app work together.
+[CPD Ingest](/products/cpd-ingest) visits trusted sources each month, checks the quality of what it finds and stores the good material in the library. The [CPD Suite app](/products/cpd-suite-app) shows that library to trainers, alongside their own diary entries, reflections and portfolio. The public website at cpdsuite.com explains the product and signs people up. The AI connector lets AI assistants search the same library.
+
+```mermaid
+flowchart LR
+  SRC[Trusted sources<br/>NHS, NICE, professional bodies] -->|monthly collection| ING[CPD Ingest<br/>collects and checks quality]
+  ING --> LIB[(Library)]
+  LIB --> APP[CPD Suite app<br/>app.cpdsuite.com]
+  LIB --> AI[AI connector<br/>Claude, ChatGPT, Grok]
+  WEB[Website<br/>cpdsuite.com] -->|sign up| APP
+  APP -->|£3.99 a month| PAY[Lemon Squeezy<br/>payments]
+  TR([Trainers]) --> WEB
+  TR --> APP
+  TR --> AI
+```
 
 ## Key design decisions
 
 | Decision | Why we made it |
 | --- | --- |
-| Add decision | Add reason |
+| Collect content automatically every month | Keeps the library fresh without manual effort. |
+| Use an automatic score, with AI only for borderline items | Keeps quality high while keeping costs down. |
+| One plan with a 30-day free trial | Simple to understand and easy to try. |
+| Locked users can still see their records | People never lose access to their own evidence. |
+| A calm, "clinical" visual style with generous space | Builds trust and reduces eye strain during long study sessions. |
+| Web app rather than app store apps | One version works on every device. |
 
 ## Out of scope
 

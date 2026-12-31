@@ -46,7 +46,9 @@
       {
         "group": "Team",
         "pages": [
-          "team/new-starters-guide"
+          "team/new-starters-guide",
+          "team/software-and-tooling",
+          "team/migration-guide"
         ]
       }
     ],

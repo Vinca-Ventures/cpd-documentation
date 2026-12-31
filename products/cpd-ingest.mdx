@@ -1,38 +1,67 @@
 ---
 title: "CPD Ingest"
-description: "What CPD Ingest is, who it is for and what it does, in plain English."
+description: "The behind-the-scenes engine that finds, checks and organises learning content for CPD Suite."
 ---
 
 ## What it is
 
-<Note>
-  Describe CPD Ingest in one or two simple sentences.
-</Note>
+CPD Ingest is the engine behind CPD Suite. It collects trusted learning material from the web (articles, videos and webinars), checks its quality and stores it in one organised library. CPD Suite users never see CPD Ingest directly. They see the results in the app's library.
+
+Think of it as a librarian who visits trusted sources every month, picks out the useful material, throws away the junk and files everything neatly on the shelves.
 
 ## Who it is for
 
-- Add the main users or customers here.
+- **Internally:** our team, as the source of all library content.
+- **Indirectly:** trainers using the [CPD Suite app](/products/cpd-suite-app), who read and log the content as CPD.
+- **AI assistants:** tools like Claude, ChatGPT and Grok can search the library through a connector (see below).
 
 ## What problem it solves
 
-- Add the problem it solves.
+Professionals need reliable, relevant material to count towards their CPD. Finding it by hand across dozens of websites takes time. CPD Ingest does that work automatically and keeps the library fresh.
 
 ## How it works (simply)
 
 <Steps>
-  <Step title="Step one">
-    Describe what happens first.
+  <Step title="Collect">
+    Once a month, CPD Ingest visits a list of trusted sources and gathers new articles, videos and webinars.
   </Step>
-  <Step title="Step two">
-    Describe what happens next.
+  <Step title="Check quality">
+    Each item is scored automatically. If a score is borderline, an AI model takes a second look. Low-quality or irrelevant pages are dropped.
   </Step>
-  <Step title="Step three">
-    Describe the result.
+  <Step title="Tidy up and tag">
+    Accepted items are cleaned up, tagged by topic and stored in our cloud storage. A regular clean-up removes anything that slipped through.
+  </Step>
+  <Step title="Serve">
+    The CPD Suite app and AI assistants request content from CPD Ingest, which handles searching and filtering.
   </Step>
 </Steps>
+
+## Where the content comes from
+
+CPD Ingest collects from more than 40 sources, grouped roughly as:
+
+| Area | Examples |
+| --- | --- |
+| Medical and research | NHS website, NICE guidance, PubMed, BMJ, The Lancet, Nature |
+| UK professional bodies | Nursing and midwifery, pharmacy, dentistry, allied health, public health |
+| First aid and resuscitation | Resuscitation Council, St John Ambulance, first aid references |
+| Workplace safety training | Fire safety, food hygiene, moving and handling (objects and people) |
+| Wellbeing and professional | Mental health, education standards, legal and management topics |
+
+## Its three parts
+
+| Part | Plain-English role |
+| --- | --- |
+| **Crawler** | Visits the sources and collects content. |
+| **Content service** | Serves the library to the CPD Suite app, with search. Access needs a key. |
+| **AI connector** | Lets AI assistants search and read the library. Public address: `https://cpdsuite.com/mcp`. |
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Add term | Add a plain-English explanation |
+| Crawl | An automatic visit to a website to collect content. |
+| Quality gate | The check that decides if an item is good enough to keep. |
+| Index | The master list of everything in the library. |
+| MCP | A standard way for AI assistants to connect to outside data. Ours is the "AI connector". |
+| API key | A password that lets an app or assistant use the content service. |

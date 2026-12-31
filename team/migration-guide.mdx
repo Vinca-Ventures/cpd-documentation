@@ -1,0 +1,54 @@
+---
+title: "Migration guide"
+description: "A checklist for moving one of our products to a new tool or hosting service."
+---
+
+Use this guide when we move a product from one service to another, for example from one hosting provider to another. The aim is to make the switch without customers noticing.
+
+See [Software and tooling](/team/software-and-tooling) for the services we use today.
+
+## Before you start
+
+- Agree with a founder which service is being replaced and why.
+- Write down who is doing the move and when.
+- Check the cost of the new service.
+- Make sure someone has admin access to both the old and new service.
+
+## Steps
+
+<Steps>
+  <Step title="List what the old service does">
+    Note everything it handles. For example, Vercel runs the CPD Suite app and also stores customers' evidence files. Both jobs need a new home.
+  </Step>
+  <Step title="Back up the data">
+    Make a copy of anything stored in the old service, such as customer records, evidence files or library content. Check the copy opens before going further.
+  </Step>
+  <Step title="Set up the new service">
+    Create the account, add team members and copy across settings like passwords and keys. Ask a developer to help with this step.
+  </Step>
+  <Step title="Test it">
+    Try the new setup before customers use it. Sign up, add a diary entry, upload evidence, open the library and download a portfolio.
+  </Step>
+  <Step title="Switch over">
+    Pick a quiet time. Point the web address (for example app.cpdsuite.com) to the new service.
+  </Step>
+  <Step title="Check everything works">
+    Repeat the tests on the live site. Watch for errors and customer messages for a few days.
+  </Step>
+  <Step title="Close the old service">
+    Wait until you are sure nothing still depends on it, then cancel it. Update [Software and tooling](/team/software-and-tooling).
+  </Step>
+</Steps>
+
+## Things that need extra care
+
+| Service | Why it needs care |
+| --- | --- |
+| **Lemon Squeezy** (payments) | Customers' subscriptions live here. Moving them can interrupt payments. |
+| **Resend** (emails) | Sign-up and password reset emails stop if this breaks. |
+| **DigitalOcean Spaces** (library) | Holds all library content. The app and AI connector both read from it. |
+| **Web addresses** (cpdsuite.com, app.cpdsuite.com) | A mistake can take the website or app offline. |
+
+## If something goes wrong
+
+Switch back to the old service straight away. This is why you keep it running until the move is confirmed.
