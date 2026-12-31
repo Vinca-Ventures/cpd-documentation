@@ -48,7 +48,8 @@
         "pages": [
           "team/new-starters-guide",
           "team/software-and-tooling",
-          "team/migration-guide"
+          "team/migration-guide",
+          "team/trello-board"
         ]
       }
     ],
@@ -68,6 +69,11 @@
           "anchor": "PostHog",
           "icon": "chart-line",
           "href": "https://eu.posthog.com/login"
+        },
+        {
+          "anchor": "Trello",
+          "icon": "trello",
+          "href": "https://trello.com/b/CKzZoM1T"
         },
         {
           "anchor": "MCP connection",
