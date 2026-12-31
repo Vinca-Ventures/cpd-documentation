@@ -2,13 +2,13 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "CPD Suite",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0057C0",
+    "light": "#4A8FE0",
+    "dark": "#1A2B49"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/images/cpd-suite-logo.png",
   "navigation": {
     "pages": [
       {
@@ -68,20 +68,21 @@
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/images/cpd-suite-logo.png",
+    "dark": "/images/cpd-suite-logo.png",
+    "href": "https://www.cpdsuite.com"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "href": "https://www.cpdsuite.com",
+        "label": "Website"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Open app",
+      "href": "https://app.cpdsuite.com"
     }
   },
   "contextual": {
@@ -98,9 +99,35 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "linkedin": "https://www.linkedin.com/company/cpd-suite",
+      "instagram": "https://www.instagram.com/cpdsuite"
+    }
+  },
+  "background": {
+    "color": {
+      "light": "#F7FAFC",
+      "dark": "#031633"
+    }
+  },
+  "fonts": {
+    "heading": {
+      "family": "Manrope",
+      "weight": 700
+    },
+    "body": {
+      "family": "Inter"
+    }
+  },
+  "seo": {
+    "organization": {
+      "id": "https://docs.cpdsuite.com",
+      "name": "CPD Suite",
+      "legalName": "CPD Suite",
+      "sameAs": [
+        "https://www.facebook.com/p/Cpd-Suite-61596464961201/",
+        "https://www.instagram.com/cpdsuite/?hl=en",
+        "https://www.linkedin.com/company/cpd-suite/posts/"
+      ]
     }
   }
 }
