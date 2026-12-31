@@ -17,6 +17,37 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "Products",
+        "pages": [
+          "products/overview",
+          "products/cpd-ingest",
+          "products/cpd-suite",
+          "products/cpd-suite-app",
+          "products/design-document"
+        ]
+      },
+      {
+        "group": "Agreements",
+        "pages": [
+          "agreements/overview",
+          "agreements/founders-agreement"
+        ]
+      },
+      {
+        "group": "Marketing",
+        "pages": [
+          "marketing/overview",
+          "marketing/social",
+          "marketing/outbound"
+        ]
+      },
+      {
+        "group": "Team",
+        "pages": [
+          "team/new-starters-guide"
+        ]
       }
     ],
     "global": {
