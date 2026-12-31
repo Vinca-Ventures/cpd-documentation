@@ -55,14 +55,24 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "DigitalOcean",
+          "icon": "server",
+          "href": "https://cloud.digitalocean.com"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "Better Stack",
+          "icon": "activity",
+          "href": "https://betterstack.com"
+        },
+        {
+          "anchor": "PostHog",
+          "icon": "chart-line",
+          "href": "https://eu.posthog.com/login"
+        },
+        {
+          "anchor": "MCP connection",
+          "icon": "plug",
+          "href": "https://cpdsuite.com/mcp"
         }
       ]
     }
