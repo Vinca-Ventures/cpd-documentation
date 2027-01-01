@@ -51,7 +51,9 @@
           "team/migration-guide",
           "team/trello-board",
           "team/agenda",
-          "team/moonshots"
+          "team/moonshots",
+          "team/decisions",
+          "team/glossary"
         ]
       }
     ],
